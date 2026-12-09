@@ -2,7 +2,8 @@
 'use strict';
 
 var glob = require('glob');
-var Mocha = require('mocha');
+// mocha 12 is ESM-only; require() returns its module namespace.
+var Mocha = require('mocha').default;
 
 var mocha = new Mocha({
   reporter: 'spec',

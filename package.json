@@ -37,9 +37,9 @@
     "eslint-plugin-ember": "^10.5.8",
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-prettier": "^4.0.0",
-    "glob": "^8.0.3",
-    "mocha": "^10.0.0",
-    "npm-run-all": "^4.1.5",
+    "glob": "^15.0.3",
+    "mocha": "^12.0.3",
+    "npm-run-all2": "^9.1.0",
     "prettier": "^2.5.1"
   },
   "engines": {
@@ -55,6 +55,9 @@
     },
     "external-editor": {
       "tmp": "^0.2.4"
+    },
+    "@ember-tooling/blueprint-model": {
+      "diff": "^8.0.4"
     }
   },
   "ember": {
